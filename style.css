@@ -1,0 +1,74 @@
+@font-face {
+    font-family: montserrat;
+    src: url(./Montserrat-VariableFont_wght.ttf);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: montserrat;
+}
+html,
+body {
+    height: 100%;
+    width: 100%;
+    color: white;
+    background-color: black;
+}
+
+#main {
+    padding: 25px;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.card {
+    position: relative;
+    height: 300px;
+    width: 250px;
+    background-color: lightblue;
+    border-radius: 7px;
+    flex-shrink: 0;
+    cursor: pointer;
+    overflow: hidden;
+    transition: all 0.5s ease;
+}
+
+.card:hover{
+    transform: scale(1.05);
+    box-shadow: 1px 1px 15px white;
+}
+
+.card img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+
+.dark {
+    position: absolute;
+    height: 30%;
+    width: 100%;
+    background: linear-gradient(transparent, black);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    bottom: -30%;
+    transition: all ease 0.5s;
+}
+
+.heart {
+    height: 30px;
+    width: 30px;
+    background-color: transparent;
+    border-radius: 50%;
+    font-size: 30px;
+}
+
+.card:hover .dark{
+    bottom: 0;
+}
